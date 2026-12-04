@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jogo da Velha desenvolvido com Node.js.">
+  <title>Jogo da Velha | TicTacToe Node</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">PROJETO NODE.JS</p>
+      <h1>Jogo da Velha</h1>
+      <p class="subtitle">Desafie alguém em uma partida de estratégia.</p>
+    </header>
+
+    <section class="game-card" aria-label="Jogo da Velha">
+      <div class="game-info">
+        <div>
+          <span class="label">VEZ DE</span>
+          <strong id="current-player">X</strong>
+        </div>
+        <p id="message" role="status" aria-live="polite">Jogador X começa!</p>
+      </div>
+
+      <div class="board" id="board" aria-label="Tabuleiro">
+        <button class="cell" data-index="0" aria-label="Casa 1"></button>
+        <button class="cell" data-index="1" aria-label="Casa 2"></button>
+        <button class="cell" data-index="2" aria-label="Casa 3"></button>
+        <button class="cell" data-index="3" aria-label="Casa 4"></button>
+        <button class="cell" data-index="4" aria-label="Casa 5"></button>
+        <button class="cell" data-index="5" aria-label="Casa 6"></button>
+        <button class="cell" data-index="6" aria-label="Casa 7"></button>
+        <button class="cell" data-index="7" aria-label="Casa 8"></button>
+        <button class="cell" data-index="8" aria-label="Casa 9"></button>
+      </div>
+
+      <button class="reset-button" id="reset-button">Nova partida</button>
+    </section>
+
+    <section class="score-card" aria-label="Placar">
+      <h2>Placar</h2>
+      <div class="scores">
+        <div class="score">
+          <span class="player-x">X</span>
+          <strong id="score-x">0</strong>
+          <small>Vitórias</small>
+        </div>
+        <div class="score">
+          <span class="draw">=</span>
+          <strong id="score-draw">0</strong>
+          <small>Empates</small>
+        </div>
+        <div class="score">
+          <span class="player-o">O</span>
+          <strong id="score-o">0</strong>
+          <small>Vitórias</small>
+        </div>
+      </div>
+      <button class="clear-button" id="clear-score">Zerar placar</button>
+    </section>
+
+    <footer>Desenvolvido com Node.js</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

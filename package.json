@@ -1,0 +1,12 @@
+{
+  "name": "tictactoe-node",
+  "version": "1.0.0",
+  "description": "Jogo da Velha desenvolvido com Node.js, HTML, CSS e JavaScript.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
